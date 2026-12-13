@@ -1,0 +1,14 @@
+# The Cat Is Innocent
+
+[![make.fun bounty](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
+[![rank](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/rank.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
+[![reward](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/reward.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
+
+Entry for the [make.fun](https://make.fun) bounty
+[One Image: The Cat Is Innocent](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c).
+
+A cat sits primly upright, paws together, eyes glancing sideways — perfectly
+innocent beside a toppled plant pot, spilled soil, and a muddy pawprint trail
+leading straight to its paws. One leaf is stuck on its head.
+
+`main.py` writes the illustration to `/output/entry.png`.
